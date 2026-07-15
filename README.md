@@ -21,7 +21,6 @@ Prerequisites
 Files expected by the notebook
 - `hmnist_28_28_RGB.csv` — dataset with flattened RGB pixels and a `label` column
 - `HAM10000_metadata.csv` — tabular metadata for EDA
-- `HAM10000_images_part_1/` — folder with image files used for inference and visualization
 
 
 - Open the notebook and run cells sequentially. Recommended workflow:
